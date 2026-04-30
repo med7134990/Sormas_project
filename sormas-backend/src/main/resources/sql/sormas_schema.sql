@@ -14893,4 +14893,9 @@ alter table community_history add nutscode varchar(10);
 
 INSERT INTO schema_version (version_number, comment) VALUES (597, 'Epipulse export module #13631');
 
+
+alter table person add column height varchar(256);
+alter table person add column religion varchar(256);
+alter table person add column isresident varchar(256);
+INSERT INTO schema_version (version_number, comment) VALUES (598, 'Epipulse export module #13631');
 -- *** Insert new sql commands BEFORE this line. Remember to always consider _history tables. ***

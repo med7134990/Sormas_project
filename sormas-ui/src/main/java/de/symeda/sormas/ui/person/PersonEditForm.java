@@ -38,6 +38,7 @@ import java.util.Objects;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.stream.Collectors;
 
+import de.symeda.sormas.ui.utils.*;
 import org.apache.commons.lang3.StringUtils;
 
 import com.vaadin.shared.ui.ErrorLevel;
@@ -89,18 +90,6 @@ import de.symeda.sormas.api.utils.fieldvisibility.checkers.CountryFieldVisibilit
 import de.symeda.sormas.api.utils.luxembourg.LuxembourgNationalHealthIdValidator;
 import de.symeda.sormas.ui.ControllerProvider;
 import de.symeda.sormas.ui.location.LocationEditForm;
-import de.symeda.sormas.ui.utils.AbstractEditForm;
-import de.symeda.sormas.ui.utils.ApproximateAgeValidator;
-import de.symeda.sormas.ui.utils.CssStyles;
-import de.symeda.sormas.ui.utils.DateComparisonValidator;
-import de.symeda.sormas.ui.utils.FieldAccessHelper;
-import de.symeda.sormas.ui.utils.FieldHelper;
-import de.symeda.sormas.ui.utils.LayoutUtil;
-import de.symeda.sormas.ui.utils.OutbreakFieldVisibilityChecker;
-import de.symeda.sormas.ui.utils.ResizableTextAreaWrapper;
-import de.symeda.sormas.ui.utils.SormasFieldGroupFieldFactory;
-import de.symeda.sormas.ui.utils.ValidationUtils;
-import de.symeda.sormas.ui.utils.ViewMode;
 import de.symeda.sormas.ui.utils.components.SormasTextField;
 
 public class PersonEditForm extends AbstractEditForm<PersonDto> {
@@ -117,7 +106,12 @@ public class PersonEditForm extends AbstractEditForm<PersonDto> {
 	private static final String NATIONAL_HEALTH_ID_WARNING_LABEL = "nationalHealthIdWarningLoc";
 	private static final String GENERAL_COMMENT_LOC = "generalCommentLoc";
 	public static final String HAS_GUARDIAN = "hasGuardian";
-	//@formatter:off
+
+//    public static final String RELIGION = "religion";
+//    public static final String HEIGHT = "height";
+//    public static final String IS_RESIDENT= "isResident";
+
+    //@formatter:off
     private static final String HTML_LAYOUT =
             loc(PERSON_INFORMATION_HEADING_LOC) +
 					fluidRowLocs(PersonDto.UUID, "")+
@@ -154,7 +148,9 @@ public class PersonEditForm extends AbstractEditForm<PersonDto> {
 					fluidRowLocs(PersonDto.EXTERNAL_ID, PersonDto.EXTERNAL_TOKEN) +
 					fluidRowLocs(PersonDto.INTERNAL_TOKEN, EXTERNAL_TOKEN_WARNING_LOC) +
 
+
 					fluidRowLocs(PersonDto.HAS_COVID_APP, PersonDto.COVID_CODE_DELIVERED) +
+                    fluidRowLocs(PersonDto.RELIGION,PersonDto.HEIGHT,PersonDto.IS_RESIDENT ) +
 
                     loc(PERINATAL_DETAILS_HEADER) +
                     divsCss(VSPACE_3,
@@ -319,8 +315,12 @@ public class PersonEditForm extends AbstractEditForm<PersonDto> {
 		addFields(PersonDto.SALUTATION, PersonDto.OTHER_SALUTATION);
 		FieldHelper.setVisibleWhen(getFieldGroup(), PersonDto.OTHER_SALUTATION, PersonDto.SALUTATION, Salutation.OTHER, true);
 
-		ComboBox sex = addField(PersonDto.SEX, ComboBox.class);
+//		ComboBox sex = addField(PersonDto.SEX, ComboBox.class);
+        ComboBox sex = addField(PersonDto.SEX, ComboBox.class);
 		addField(PersonDto.BIRTH_NAME, TextField.class);
+        addField(PersonDto.RELIGION, TextField.class);
+        addField(PersonDto.HEIGHT, ComboBox.class);
+        addField(PersonDto.IS_RESIDENT, NullableOptionGroup.class);
 		addField(PersonDto.NICKNAME, TextField.class);
 		addField(PersonDto.MOTHERS_MAIDEN_NAME, TextField.class);
 		addFields(PersonDto.MOTHERS_NAME, PersonDto.FATHERS_NAME);

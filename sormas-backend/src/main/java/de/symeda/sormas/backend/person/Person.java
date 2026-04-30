@@ -18,6 +18,7 @@
 package de.symeda.sormas.backend.person;
 
 import static de.symeda.sormas.api.utils.FieldConstraints.CHARACTER_LIMIT_DEFAULT;
+//import static javax.faces.component.html.HtmlGraphicImage.PropertyKeys.height;
 
 import java.util.ArrayList;
 import java.util.Date;
@@ -242,6 +243,10 @@ public class Person extends AbstractDomainObject implements IsPerson, HasExterna
 	private List<EventParticipant> eventParticipants = new ArrayList<>();
 	private List<Immunization> immunizations = new ArrayList<>();
 	private List<TravelEntry> travelEntries = new ArrayList<>();
+
+    private String height;
+    private String isResident;
+    private String religion;
 
 	@Column(nullable = false, length = CHARACTER_LIMIT_DEFAULT)
 	public String getFirstName() {
@@ -690,7 +695,32 @@ public class Person extends AbstractDomainObject implements IsPerson, HasExterna
 		this.personContactDetails = personContactDetails;
 	}
 
-	/**
+    public String getHeight() {
+        return height;
+    }
+
+    public void setHeight(String height) {
+        this.height = height;
+    }
+
+    public String getIsResident() {
+        return isResident;
+    }
+
+    public void setIsResident(String isResident) {
+        this.isResident = isResident;
+    }
+
+    public String getReligion() {
+        return religion;
+    }
+
+    public void setReligion(String religion) {
+        this.religion = religion;
+    }
+
+
+    /**
 	 * This change date has to be set whenever one of the embedded lists is modified: !oldList.equals(newList)
 	 *
 	 * @return

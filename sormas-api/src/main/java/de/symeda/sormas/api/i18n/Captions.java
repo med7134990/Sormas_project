@@ -2853,6 +2853,9 @@ public interface Captions {
 	String surveyNew = "surveyNew";
 	String surveyNewSurvey = "surveyNewSurvey";
 	String surveySend = "surveySend";
+    String person_height = "person.height";
+    String person_religion = "person.religion";
+    String person_isResident = "person.is_Resident";
 	String surveySurveyList = "surveySurveyList";
 	String surveySurveyTokenList = "surveySurveyTokenList";
 	String SurveyToken = "SurveyToken";

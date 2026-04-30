@@ -139,7 +139,16 @@ public class PersonDto extends PseudonymizableDto implements IsPerson {
 	public static final String LIVING_STATUS = "livingStatus";
 	public static final String WORK_PLACE = "workPlace";
 	public static final String WORK_PLACE_TEXT = "workPlaceText";
+    public static final String RELIGION = "religion";
+    public static final String HEIGHT = "height";
+    public static final String IS_RESIDENT= "isResident";
 	private static final long serialVersionUID = -8558187171374254398L;
+
+
+
+    private String height;
+    private String isResident;
+    private String religion;
 
 	// Fields are declared in the order they should appear in the import template
 	@Outbreaks
@@ -1193,8 +1202,32 @@ public class PersonDto extends PseudonymizableDto implements IsPerson {
 	public void setLivingStatus(LivingStatus livingStatus) {
 		this.livingStatus = livingStatus;
 	}
+    public String getHeight() {
+        return height;
+    }
 
-	@Override
+    public void setHeight(String height) {
+        this.height = height;
+    }
+
+    public String getIsResident() {
+        return isResident;
+    }
+
+    public void setIsResident(String isResident) {
+        this.isResident = isResident;
+    }
+
+    public String getReligion() {
+        return religion;
+    }
+
+    public void setReligion(String religion) {
+        this.religion = religion;
+    }
+
+
+    @Override
 	public PersonDto clone() throws CloneNotSupportedException {
 		PersonDto clone = (PersonDto) super.clone();
 		clone.setAddress((LocationDto) getAddress().clone());

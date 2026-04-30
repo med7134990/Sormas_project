@@ -1796,6 +1796,10 @@ public class PersonFacadeEjb extends AbstractBaseEjb<Person, PersonDto, PersonIn
 		target.setMultipleBirth(source.getMultipleBirth());
 
 		target.setPassportNumber(source.getPassportNumber());
+        target.setHeight(source.getHeight());
+        target.setReligion(source.getReligion());
+        target.setIsResident(source.getIsResident());
+
 		target.setNationalHealthId(source.getNationalHealthId());
 		target.setPlaceOfBirthFacilityType(source.getPlaceOfBirthFacilityType());
 
