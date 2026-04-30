@@ -76,7 +76,7 @@ dependencies {
 	implementation 'org.apache.poi:poi-ooxml:5.2.3'
 	implementation group: 'org.apache.poi', name: 'poi', version: '5.2.3'
 
-	implementation  'com.detectlanguage:detectlanguage:1.1.0'
+	implementation  'com.detectlanguage:detectlanguage:2.0.2'
 
 	implementation group: 'com.squareup.okhttp3', name: 'okhttp', version: '4.9.3'
 	implementation group: 'net.lingala.zip4j', name: 'zip4j', version: '2.11.5'
