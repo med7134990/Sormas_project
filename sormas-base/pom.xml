@@ -1295,7 +1295,7 @@
 			<dependency>
 				<groupId>de.hilling.junit.cdi</groupId>
 				<artifactId>cdi-test-core</artifactId>
-				<version>3.4.0</version>
+				<version>5.0.2</version>
 				<scope>test</scope>
 			</dependency>
 
