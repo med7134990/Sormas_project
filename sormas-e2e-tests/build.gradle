@@ -82,9 +82,9 @@ dependencies {
 	implementation group: 'net.lingala.zip4j', name: 'zip4j', version: '2.11.5'
 
 	implementation group: 'com.github.cafdataprocessing', name: 'language-detection', version: '4.1.0-1206'
-	implementation group: 'org.apache.tika', name: 'tika-langdetect-optimaize', version: '2.6.0'
-	implementation group: 'org.apache.tika', name: 'tika-langdetect', version: '2.6.0', ext: 'pom'
-	implementation group: 'org.apache.tika', name: 'tika-core', version: '2.6.0'
+	implementation group: 'org.apache.tika', name: 'tika-langdetect-optimaize', version: '3.3.0'
+	implementation group: 'org.apache.tika', name: 'tika-langdetect', version: '3.3.0', ext: 'pom'
+	implementation group: 'org.apache.tika', name: 'tika-core', version: '3.3.0'
 	implementation group: 'ru.yandex.qatools.ashot', name: 'ashot', version: '1.5.4'
 	implementation group: 'org.jdom', name: 'jdom', version: '2.0.2'
 
