@@ -14,12 +14,12 @@ jobs:
 
     steps:
       - name: Checkout development branch
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           path: head
 
       - name: Checkout master branch
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           ref: master
           path: base
