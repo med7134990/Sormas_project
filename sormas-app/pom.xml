@@ -14,7 +14,7 @@
 
 	<properties>
 		<android.manifestFile>${project.basedir}/app/src/main/AndroidManifest.xml</android.manifestFile>
-		<gradle.version>8.0</gradle.version>
+		<gradle.version>9.6.1</gradle.version>
 		<maven.compiler.release>17</maven.compiler.release>
 	</properties>
 
