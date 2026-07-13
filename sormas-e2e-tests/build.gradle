@@ -13,7 +13,7 @@ repositories {
 }
 
 dependencies {
-	implementation "org.junit.jupiter:junit-jupiter:5.4.2"
+	implementation "org.junit.jupiter:junit-jupiter:6.1.2"
 	implementation("io.qameta.allure:allure-cucumber4-jvm:$allureVersion")
 	implementation("org.jsoup:jsoup:$jsoupVersion")
 	implementation 'xmlunit:xmlunit:1.6'
